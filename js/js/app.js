@@ -1,0 +1,1 @@
+document.getElementById("buyForm").addEventListener("submit", buyGame);
